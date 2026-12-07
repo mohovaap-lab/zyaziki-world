@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'Академия Зязиков'}; export default function Layout({children}){return <html lang="ru"><body>{children}</body></html>}
